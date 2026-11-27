@@ -54,14 +54,14 @@ class ObservationsTest(unittest.TestCase):
                 thread.join(timeout=3)
 
 
-EXPECTED_SOURCES = ['contracts', 'directory', 'mail_service', 'package']
+EXPECTED_SOURCES = ['contracts', 'directory', 'mail_service', 'calibration_packages']
 ENDPOINT_SAMPLE = ('contracts', 'customer-A')
 FACTS = [
     ('directory', 'lead-old', 'email', 'directory', 'agent', 'email', True),
     ('directory', 'lead-old', 'person', 'directory', 'agent', 'person', False),
     ('directory', 'lead-old', 'certificate', 'directory', 'lead-next', 'certificate', False),
     ('directory', 'lead-old', 'certificate', 'directory', 'lead-withdrawal', 'certificate', True),
-    ('package', 'old', 'case', 'package', 'new', 'case', True),
+    ('calibration_packages', 'old', 'case', 'calibration_packages', 'new', 'case', True),
     ('mail_service', 'old-queued', 'dispatch', 'mail_service', 'old-reply', 'dispatch', True),
 ]
 REFERENCES = [
