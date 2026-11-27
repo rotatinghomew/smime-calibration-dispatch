@@ -54,7 +54,7 @@ class ObservationsTest(unittest.TestCase):
                 thread.join(timeout=3)
 
 
-EXPECTED_SOURCES = ['contracts', 'directory', 'mail_service', 'calibration_packages']
+EXPECTED_SOURCES = ['calibration_packages', 'contracts', 'directory', 'mail_service']
 ENDPOINT_SAMPLE = ('contracts', 'customer-A')
 FACTS = [
     ('directory', 'lead-old', 'email', 'directory', 'agent', 'email', True),
