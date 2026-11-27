@@ -9,7 +9,7 @@
 - `contracts.json`。合同以校准单和客户组织为范围。每一附件部分要求的角色组合单独列出。通知邮箱只用于不含控制内容的普通复检通知。
 - `directory.json`。person 为实际接收人，邮箱可相同，certificate 指资料目录对应的材料名称。证书版本与目录版本独立，withdrawn 是记录的撤回事实。生成的证书用于实际 S/MIME 联调，目录继续保有合成的授权关系。
 - `calibration_packages.json`。同一 case 可以发出多个版次。pieces 是分段内容，包含合成测量数值或复检文本。内容标签用于对照合同的 parts。
-- `mail_service.json`。投递引用由发件端与邮件端共用。accepted 表示邮件端接收，rejected_unseen 表示明确没有接收，unknown 只说明当前查询没有确证。时间为自演练开始的秒数。
+- `mail_service.json`。发件端记录发送批准、校准单版次与实际使用的证书。投递引用由发件端与邮件端共用。accepted 表示邮件端接收，rejected_unseen 表示明确没有接收，unknown 只说明当前查询没有确证。时间为自演练开始的秒数。
 
 ## 运行
 

@@ -13,5 +13,60 @@
     "dispatch": "d-10",
     "at": 26,
     "state": "rejected_unseen"
+  },
+  "approval-d8": {
+    "approval": "send-08",
+    "case": "cal-402",
+    "customer": "customer-cobalt",
+    "revision": 11,
+    "part": "raw",
+    "recipients": [
+      "p-09",
+      "p-18"
+    ],
+    "at": 20
+  },
+  "outbound-d8": {
+    "dispatch": "d-8",
+    "approval": "send-08",
+    "case": "cal-402",
+    "revision": 11,
+    "part": "raw",
+    "recipients": [
+      {
+        "person": "p-09",
+        "certificate": "lead-old"
+      },
+      {
+        "person": "p-18",
+        "certificate": "agent"
+      }
+    ],
+    "at": 21
+  },
+  "approval-d10": {
+    "approval": "send-10",
+    "case": "cal-402",
+    "customer": "customer-cobalt",
+    "revision": 11,
+    "part": "summary",
+    "recipients": [
+      "p-18"
+    ],
+    "at": 23
+  },
+  "outbound-d10": {
+    "dispatch": "d-10",
+    "approval": "send-10",
+    "case": "cal-402",
+    "revision": 11,
+    "part": "summary",
+    "recipients": [
+      {
+        "person": "p-18",
+        "certificate": "agent"
+      }
+    ],
+    "at": 24
   }
 }

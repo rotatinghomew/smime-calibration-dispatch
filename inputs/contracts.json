@@ -35,5 +35,18 @@
         "p-09"
       ]
     }
+  },
+  "appointment-after-handoff": {
+    "case": "cal-402",
+    "customer": "customer-cobalt",
+    "from": 27,
+    "allowed": {
+      "lab-agent": [
+        "p-18"
+      ],
+      "quality-lead": [
+        "p-20"
+      ]
+    }
   }
 }

@@ -51,5 +51,14 @@
     "certificate": "alternate",
     "revision": 6,
     "at": 24
+  },
+  "substitute-current": {
+    "customer": "customer-cobalt",
+    "person": "p-20",
+    "role": "quality-lead",
+    "email": "qa@cobalt.invalid",
+    "certificate": "alternate",
+    "revision": 7,
+    "at": 27
   }
 }
