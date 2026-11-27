@@ -1,0 +1,17 @@
+{
+  "old-queued": {
+    "dispatch": "d-8",
+    "at": 22,
+    "state": "unknown"
+  },
+  "old-reply": {
+    "dispatch": "d-8",
+    "at": 29,
+    "state": "accepted"
+  },
+  "parallel-reply": {
+    "dispatch": "d-10",
+    "at": 26,
+    "state": "rejected_unseen"
+  }
+}

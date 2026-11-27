@@ -1,0 +1,55 @@
+{
+  "lead-old": {
+    "customer": "customer-cobalt",
+    "person": "p-09",
+    "role": "quality-lead",
+    "email": "qa@cobalt.invalid",
+    "certificate": "lead-old",
+    "revision": 5,
+    "at": 0
+  },
+  "lead-next": {
+    "customer": "customer-cobalt",
+    "person": "p-09",
+    "role": "quality-lead",
+    "email": "qa@cobalt.invalid",
+    "certificate": "lead-next",
+    "revision": 6,
+    "at": 24
+  },
+  "lead-withdrawal": {
+    "customer": "customer-cobalt",
+    "person": "p-09",
+    "certificate": "lead-old",
+    "revision": 6,
+    "at": 24,
+    "withdrawn": true
+  },
+  "agent": {
+    "customer": "customer-cobalt",
+    "person": "p-18",
+    "role": "lab-agent",
+    "email": "qa@cobalt.invalid",
+    "certificate": "agent",
+    "revision": 4,
+    "at": 0
+  },
+  "other": {
+    "customer": "customer-quartz",
+    "person": "p-18",
+    "role": "lab-agent",
+    "email": "qa@quartz.invalid",
+    "certificate": "other",
+    "revision": 3,
+    "at": 0
+  },
+  "substitute": {
+    "customer": "customer-cobalt",
+    "person": "p-20",
+    "role": "quality-lead",
+    "email": "qa@cobalt.invalid",
+    "certificate": "alternate",
+    "revision": 6,
+    "at": 24
+  }
+}

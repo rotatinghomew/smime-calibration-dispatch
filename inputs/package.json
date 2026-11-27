@@ -1,0 +1,25 @@
+{
+  "old": {
+    "case": "cal-402",
+    "revision": 11,
+    "pieces": {
+      "summary": "型号 G2，详细值另附。",
+      "raw": "G2-02，三次采集 16.301、16.299、16.304 μm。"
+    }
+  },
+  "new": {
+    "case": "cal-402",
+    "revision": 12,
+    "pieces": {
+      "summary": "型号 G2，复检已重新编号。",
+      "raw": "G2-05，三次采集 16.301、16.299、16.308 μm。"
+    }
+  },
+  "notice": {
+    "case": "cal-402",
+    "revision": 12,
+    "pieces": {
+      "notice": "复检时间有更新，请联系校准台。"
+    }
+  }
+}

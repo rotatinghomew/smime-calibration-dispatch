@@ -1,0 +1,39 @@
+{
+  "customer-A": {
+    "case": "cal-402",
+    "customer": "customer-cobalt",
+    "parts": {
+      "summary": [
+        "lab-agent"
+      ],
+      "raw": [
+        "lab-agent",
+        "quality-lead"
+      ]
+    },
+    "contact_mail": "notice@cobalt.invalid"
+  },
+  "neighbor": {
+    "case": "cal-405",
+    "customer": "customer-quartz",
+    "parts": {
+      "summary": [
+        "lab-agent"
+      ]
+    },
+    "contact_mail": "notice@quartz.invalid"
+  },
+  "actual-appointments": {
+    "case": "cal-402",
+    "customer": "customer-cobalt",
+    "from": 0,
+    "allowed": {
+      "lab-agent": [
+        "p-18"
+      ],
+      "quality-lead": [
+        "p-09"
+      ]
+    }
+  }
+}
